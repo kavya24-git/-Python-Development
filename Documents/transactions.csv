@@ -1,0 +1,31 @@
+date,description,amount,type
+2026-12-01,Salary Credit,50000,income
+2026-12-01,House Rent,12000,expense
+2026-12-02,Swiggy Food Order,450,expense
+2026-12-02,DMart Grocery,3200,expense
+2026-12-03,Electricity Bill,1150,expense
+2026-12-03,Amazon Shopping,2499,expense
+2026-12-04,Zomato Food Order,320,expense
+2026-12-04,Petrol Pump,1500,expense
+2026-12-05,Freelance Payment,8000,income
+2026-12-05,Netflix Subscription,649,expense
+2026-12-06,Uber Ride,280,expense
+2026-12-06,Blinkit Grocery,890,expense
+2026-12-07,Mobile Recharge,799,expense
+2026-12-07,Swiggy Food Order,520,expense
+2026-12-08,Medical Shop,650,expense
+2026-12-08,Restaurant Dinner,1850,expense
+2026-12-09,Investment Return,3000,income
+2026-12-09,Amazon Electronics,4500,expense
+2026-12-10,WiFi Bill,999,expense
+2026-12-10,Zomato Snacks,210,expense
+2026-12-11,Supermarket Grocery,1450,expense
+2026-12-11,Movie Tickets,800,expense
+2026-12-12,Petrol Pump,1200,expense
+2026-12-12,Swiggy Lunch,380,expense
+2026-12-13,Gym Membership,1500,expense
+2026-12-13,Book Store,450,expense
+2026-12-13,Dividends,1200,income
+2026-12-13,Coffee Shop,180,expense
+2026-12-13,Uber Ride,340,expense
+2026-12-13,Online Course,1999,expense

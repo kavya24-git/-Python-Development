@@ -1,0 +1,26 @@
+==========================================
+       PERSONAL FINANCE REPORT            
+==========================================
+Total Income  : Rs 62200.00
+Total Expense : Rs 40765.00
+Net Savings   : Rs 21435.00
+Skipped Rows  : 0
+
+--- Spending by Category ---
+Rent           : Rs 12000.00 ( 29.4%)
+Food           : Rs  3910.00 (  9.6%)
+Groceries      : Rs  5540.00 ( 13.6%)
+Utilities      : Rs  2948.00 (  7.2%)
+Shopping       : Rs  7449.00 ( 18.3%)
+Transport      : Rs  3320.00 (  8.1%)
+Entertainment  : Rs  1449.00 (  3.6%)
+Health         : Rs  2150.00 (  5.3%)
+Education      : Rs  1999.00 (  4.9%)
+
+--- Top 5 Biggest Expenses ---
+- House Rent               : Rs 12000.00
+- Amazon Electronics       : Rs 4500.00
+- DMart Grocery            : Rs 3200.00
+- Amazon Shopping          : Rs 2499.00
+- Online Course            : Rs 1999.00
+==========================================

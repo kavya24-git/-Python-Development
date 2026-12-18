@@ -1,0 +1,9 @@
+pyproject.toml
+src/my_etl_pipeline/__init__.py
+src/my_etl_pipeline/pipeline.py
+src/my_etl_pipeline.egg-info/PKG-INFO
+src/my_etl_pipeline.egg-info/SOURCES.txt
+src/my_etl_pipeline.egg-info/dependency_links.txt
+src/my_etl_pipeline.egg-info/requires.txt
+src/my_etl_pipeline.egg-info/top_level.txt
+tests/test_pipeline.py

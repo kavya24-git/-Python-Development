@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "my_etl_pipeline"
+version = "0.1.0"
+description = "A lightweight modular ETL pipeline library."
+authors = [{ name = "Devikavya Bonagiri" }]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest"]

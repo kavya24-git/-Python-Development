@@ -1,0 +1,22 @@
+{
+  "Swiggy": "Food",
+  "Zomato": "Food",
+  "Restaurant": "Food",
+  "Coffee": "Food",
+  "DMart": "Groceries",
+  "Blinkit": "Groceries",
+  "Supermarket": "Groceries",
+  "Uber": "Transport",
+  "Petrol": "Transport",
+  "Amazon": "Shopping",
+  "Book": "Shopping",
+  "Electricity": "Utilities",
+  "WiFi": "Utilities",
+  "Mobile": "Utilities",
+  "Netflix": "Entertainment",
+  "Movie": "Entertainment",
+  "Medical": "Health",
+  "Gym": "Health",
+  "House Rent": "Rent",
+  "Course": "Education"
+}

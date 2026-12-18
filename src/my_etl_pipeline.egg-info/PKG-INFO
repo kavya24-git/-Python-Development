@@ -1,0 +1,8 @@
+Metadata-Version: 2.4
+Name: my_etl_pipeline
+Version: 0.1.0
+Summary: A lightweight modular ETL pipeline library.
+Author: Devikavya Bonagiri
+Requires-Python: >=3.10
+Provides-Extra: dev
+Requires-Dist: pytest; extra == "dev"
